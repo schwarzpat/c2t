@@ -1,4 +1,4 @@
-[swift_pattern_discovery_howto.md](https://github.com/user-attachments/files/27630849/swift_pattern_discovery_howto.md)
+ 
 # SWIFT MT ↔ Customer Account — Pattern Discovery Tool
 ## How to Use
 
